@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>QuickDesk Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to right, #ff9a9e, #fad0c4);
+      font-family: 'Segoe UI', sans-serif;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .main-menu {
+      text-align: center;
+      background-color: rgba(255, 255, 255, 0.15);
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 0 30px rgba(0,0,0,0.2);
+      backdrop-filter: blur(10px);
+    }
+
+    .main-menu h1 {
+      font-size: 3rem;
+      color: #ffffff;
+      margin-bottom: 40px;
+      text-shadow: 2px 2px 4px #000;
+    }
+
+    .menu-button {
+      display: block;
+      width: 250px;
+      margin: 15px auto;
+      padding: 15px;
+      font-size: 1.2rem;
+      font-weight: bold;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      color: white;
+      transition: all 0.3s ease;
+    }
+
+    .menu-button:hover {
+      transform: scale(1.05);
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    }
+
+    .btn-create { background: linear-gradient(to right, #36d1dc, #5b86e5); }
+    .btn-tickets { background: linear-gradient(to right, #ff6a00, #ee0979); }
+    .btn-logout  { background: linear-gradient(to right, #ff512f, #dd2476); }
+  </style>
+</head>
+<body>
+  <div class="main-menu">
+    <h1>Welcome to QuickDesk</h1>
+    <button class="menu-button btn-create" onclick="location.href='create-ticket.html'">Create Ticket</button>
+    <button class="menu-button btn-tickets" onclick="location.href='my-tickets.html'">My Tickets</button>
+    <button class="menu-button btn-tickets" onclick="location.href='categories.html'">Categories</button>
+    <button class="menu-button btn-logout" onclick="location.href='login.html'">Logout</button>
+    <button class="menu-button btn-exit" onclick="location.href='exit.html'">⛔ Exit</button>
+  </div>
+</body>
+</html>

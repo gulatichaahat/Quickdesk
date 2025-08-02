@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Create Ticket - QuickDesk</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to right, #ffecd2, #fcb69f);
+      font-family: 'Segoe UI', sans-serif;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .ticket-container {
+      background-color: rgba(255, 255, 255, 0.15);
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 0 25px rgba(0,0,0,0.2);
+      backdrop-filter: blur(10px);
+      text-align: center;
+      width: 90%;
+      max-width: 500px;
+    }
+
+    .ticket-container h2 {
+      font-size: 2rem;
+      color: #fff;
+      margin-bottom: 20px;
+      text-shadow: 1px 1px 3px #000;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 14px;
+      margin: 10px 0;
+      border-radius: 8px;
+      border: none;
+      font-size: 1rem;
+    }
+
+    textarea {
+      resize: vertical;
+    }
+
+    .btn-submit {
+      background: linear-gradient(to right, #56ab2f, #a8e063);
+      color: #fff;
+      font-weight: bold;
+      border: none;
+      padding: 14px 24px;
+      font-size: 1rem;
+      border-radius: 10px;
+      cursor: pointer;
+      margin-top: 10px;
+      transition: 0.3s ease;
+    }
+
+    .btn-submit:hover {
+      transform: scale(1.05);
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    }
+  </style>
+</head>
+<body>
+  <div class="ticket-container">
+    <h2>Create a Support Ticket</h2>
+    <form>
+      <input type="text" placeholder="Subject" required />
+      <select required>
+        <option value="">Select Category</option>
+        <option value="tech">Technical</option>
+        <option value="billing">Billing</option>
+        <option value="general">General</option>
+      </select>
+      <textarea rows="4" placeholder="Describe your issue..." required></textarea>
+      <input type="file" />
+      <button type="submit" class="btn-submit">Submit Ticket</button>
+    </form>
+  </div>
+  <div class="container">
+    <h2>Manage Ticket Categories</h2>
+    <input type="text" placeholder="Enter new category">
+    <button class="btn">Add Category</button>
+
+    <ul>
+      <li>Login Issues <button class="btn">Delete</button></li>
+      <li>Technical Support <button class="btn">Delete</button></li>
+      <li>Billing <button class="btn">Delete</button></li>
+    </ul>
+
+    <div class="button-container">
+      <a href="index.html"><button class="back-btn">⬅ Back to Main Menu</button></a>
+      <a href="exit.html"><button class="exit-btn">⛔ Exit</button></a>
+    </div>
+  </div>
+</body>
+</html>

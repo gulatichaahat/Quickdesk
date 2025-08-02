@@ -1,0 +1,227 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #ffecd2, #fcb69f);
+}
+
+.centered-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 20px;
+  text-align: center;
+}
+
+h1 {
+  color: #ff6f00;
+  margin-bottom: 20px;
+}
+
+input {
+  padding: 12px;
+  margin: 10px;
+  width: 250px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+button {
+  padding: 12px 20px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  margin: 10px;
+  cursor: pointer;
+  color: white;
+  background: linear-gradient(to right, #ff6f61, #ff914d);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  transition: 0.3s ease-in-out;
+}
+
+button:hover {
+  background: linear-gradient(to right, #ff914d, #ff6f61);
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Button variants */
+.btn-primary {
+  background: linear-gradient(to right, #2196f3, #42a5f5);
+}
+
+.btn-primary:hover {
+  background: linear-gradient(to right, #42a5f5, #2196f3);
+}
+
+.btn-secondary {
+  background: linear-gradient(to right, #673ab7, #9575cd);
+}
+
+.btn-secondary:hover {
+  background: linear-gradient(to right, #9575cd, #673ab7);
+}
+.btn-success {
+  background: linear-gradient(to right, #28a745, #85e085);
+}
+.btn-success:hover {
+  background: linear-gradient(to right, #85e085, #28a745);
+}
+
+.btn-warning {
+  background: linear-gradient(to right, #ffb74d, #ff9800);
+}
+.btn-warning:hover {
+  background: linear-gradient(to right, #ff9800, #ffb74d);
+}
+
+.btn-info {
+  background: linear-gradient(to right, #00bcd4, #4dd0e1);
+}
+.btn-info:hover {
+  background: linear-gradient(to right, #4dd0e1, #00bcd4);
+}
+
+.btn-dark {
+  background: linear-gradient(to right, #424242, #757575);
+}
+.btn-dark:hover {
+  background: linear-gradient(to right, #757575, #424242);
+}
+
+.btn-danger {
+  background: linear-gradient(to right, #ff4d4d, #ff6666);
+}
+.btn-danger:hover {
+  background: linear-gradient(to right, #ff6666, #ff4d4d);
+}
+
+.filter-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 300px;
+  background: white;
+  padding: 1rem;
+  border-radius: 6px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+select {
+  margin-bottom: 1rem;
+  padding: 0.5rem;
+}
+.ticket-card {
+  border: 1px solid #ccc;
+  padding: 1rem;
+  margin: 1rem 0;
+  border-radius: 6px;
+  background: #f9f9f9;
+}
+.comment-block {
+  border-left: 4px solid #007bff;
+  padding: 0.5rem 1rem;
+  margin-bottom: 1rem;
+  background: #f2f8ff;
+}
+#categoryList li {
+  margin: 0.5rem 0;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+
+.logout {
+  background: linear-gradient(to right, #8e2de2, #4a00e0);
+}
+textarea {
+  width: 250px;
+  height: 100px;
+  padding: 12px;
+  margin: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  resize: vertical;
+}
+
+select {
+  width: 270px;
+  padding: 12px;
+  margin: 10px;
+  border-radius: 8px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  background-color: white;
+}
+
+input[type="file"] {
+  margin: 10px;
+  font-size: 1rem;
+}
+.ticket-info {
+  background-color: #f2f2f2;
+  padding: 16px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  text-align: left;
+  width: 100%;
+  max-width: 500px;
+}
+
+.conversation {
+  width: 100%;
+  max-width: 500px;
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.message {
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+  position: relative;
+}
+
+.user-message {
+  background-color: #e1f5fe;
+  border-left: 5px solid #03a9f4;
+}
+
+.agent-message {
+  background-color: #e8f5e9;
+  border-left: 5px solid #4caf50;
+}
+
+.timestamp {
+  font-size: 0.75rem;
+  color: #666;
+  display: block;
+  margin-top: 4px;
+}
+
+.reply-form textarea {
+  width: 100%;
+  max-width: 500px;
+  height: 100px;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  margin-bottom: 10px;
+}

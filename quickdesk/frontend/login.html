@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>QuickDesk Login</title>
+  <link rel="stylesheet" href="login.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="centered-container">
+    <h1>QuickDesk Login</h1>
+    <form class="login-form">
+      <input type="text" placeholder="Username" required />
+      <input type="password" placeholder="Password" required />
+      <button type="submit" class="btn-primary">Login</button>
+    </form>
+    <button onclick="location.href='register.html'" class="btn-secondary">Create Account</button>
+  </div>
+  <div class="container">
+    <h2>Manage Ticket Categories</h2>
+    <input type="text" placeholder="Enter new category">
+    <button class="btn">Add Category</button>
+
+    <ul>
+      <li>Login Issues <button class="btn">Delete</button></li>
+      <li>Technical Support <button class="btn">Delete</button></li>
+      <li>Billing <button class="btn">Delete</button></li>
+    </ul>
+
+    <div class="button-container">
+      <a href="index.html"><button class="back-btn">⬅ Back to Main Menu</button></a>
+      <a href="exit.html"><button class="exit-btn">⛔ Exit</button></a>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>My Tickets - QuickDesk</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to right, #89f7fe, #66a6ff);
+      font-family: 'Segoe UI', sans-serif;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .tickets-container {
+      background-color: rgba(255, 255, 255, 0.15);
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 0 25px rgba(0,0,0,0.2);
+      backdrop-filter: blur(10px);
+      text-align: center;
+      width: 90%;
+      max-width: 700px;
+    }
+
+    h2 {
+      font-size: 2.2rem;
+      color: #fff;
+      margin-bottom: 20px;
+      text-shadow: 1px 1px 4px #000;
+    }
+
+    .ticket {
+      background-color: rgba(255,255,255,0.8);
+      padding: 15px 20px;
+      margin: 15px 0;
+      border-radius: 10px;
+      text-align: left;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    }
+
+    .ticket strong {
+      display: block;
+      color: #222;
+      font-size: 1.1rem;
+    }
+
+    .ticket small {
+      color: #666;
+    }
+
+    .btn-view {
+      margin-top: 10px;
+      padding: 10px 20px;
+      font-size: 1rem;
+      background: linear-gradient(to right, #ff9966, #ff5e62);
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn-view:hover {
+      transform: scale(1.05);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    }
+  </style>
+</head>
+<body>
+  <div class="tickets-container">
+    <h2>My Tickets</h2>
+
+    <div class="ticket">
+      <strong>Subject: Login issue</strong>
+      <small>Status: Open</small><br />
+      <button class="btn-view" onclick="location.href='ticket-detail.html'">View</button>
+    </div>
+
+    <div class="ticket">
+      <strong>Subject: Billing not updated</strong>
+      <small>Status: In Progress</small><br />
+      <button class="btn-view" onclick="location.href='ticket-detail.html'">View</button>
+    </div>
+
+  </div>
+  <div class="container">
+    <h2>Manage Ticket Categories</h2>
+    <input type="text" placeholder="Enter new category">
+    <button class="btn">Add Category</button>
+
+    <ul>
+      <li>Login Issues <button class="btn">Delete</button></li>
+      <li>Technical Support <button class="btn">Delete</button></li>
+      <li>Billing <button class="btn">Delete</button></li>
+    </ul>
+
+    <div class="button-container">
+      <a href="index.html"><button class="back-btn">⬅ Back to Main Menu</button></a>
+      <a href="exit.html"><button class="exit-btn">⛔ Exit</button></a>
+    </div>
+  </div>
+</body>
+</html>

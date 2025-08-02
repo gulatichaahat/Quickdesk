@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Manage Users - QuickDesk Admin</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to right, #89f7fe, #66a6ff);
+      font-family: 'Segoe UI', sans-serif;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .user-container {
+      background-color: rgba(255, 255, 255, 0.15);
+      padding: 40px;
+      border-radius: 20px;
+      width: 90%;
+      max-width: 750px;
+      box-shadow: 0 0 25px rgba(0,0,0,0.25);
+      backdrop-filter: blur(10px);
+      text-align: center;
+    }
+
+    h2 {
+      color: #fff;
+      font-size: 2.2rem;
+      margin-bottom: 20px;
+      text-shadow: 1px 1px 4px #000;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 20px;
+    }
+
+    th, td {
+      padding: 12px;
+      text-align: center;
+      background: rgba(255,255,255,0.9);
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+
+    th {
+      background: #00b4db;
+      color: white;
+      font-weight: bold;
+    }
+
+    select {
+      padding: 6px;
+      border-radius: 6px;
+      border: none;
+      font-size: 1rem;
+    }
+
+    .btn-role {
+      background-color: #6a11cb;
+      color: white;
+      padding: 8px 12px;
+      margin-left: 6px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    .btn-role:hover {
+      background-color: #2575fc;
+      transform: scale(1.05);
+    }
+
+    .btn-delete {
+      background-color: #ff4e50;
+      color: white;
+      padding: 8px 12px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    .btn-delete:hover {
+      background-color: #c0392b;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <div class="user-container">
+    <h2>Manage Users</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th>User</th>
+          <th>Email</th>
+          <th>Role</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>John Doe</td>
+          <td>john@example.com</td>
+          <td>
+            <select>
+              <option>User</option>
+              <option>Agent</option>
+              <option selected>Admin</option>
+            </select>
+          </td>
+          <td>
+            <button class="btn-role">Update</button>
+            <button class="btn-delete">Delete</button>
+          </td>
+        </tr>
+        <tr>
+          <td>Jane Smith</td>
+          <td>jane@example.com</td>
+          <td>
+            <select>
+              <option selected>User</option>
+              <option>Agent</option>
+              <option>Admin</option>
+            </select>
+          </td>
+          <td>
+            <button class="btn-role">Update</button>
+            <button class="btn-delete">Delete</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="container">
+    <h2>Manage Ticket Categories</h2>
+    <input type="text" placeholder="Enter new category">
+    <button class="btn">Add Category</button>
+
+    <ul>
+      <li>Login Issues <button class="btn">Delete</button></li>
+      <li>Technical Support <button class="btn">Delete</button></li>
+      <li>Billing <button class="btn">Delete</button></li>
+    </ul>
+
+    <div class="button-container">
+      <a href="index.html"><button class="back-btn">⬅ Back to Main Menu</button></a>
+      <a href="exit.html"><button class="exit-btn">⛔ Exit</button></a>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin - User Management</title>
+  <link rel="stylesheet" href="admin-users.css">
+</head>
+<body>
+  <div class="admin-container">
+    <h2>User Management</h2>
+
+    <table class="user-table">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Role</th>
+          <th>Status</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Sample row -->
+        <tr>
+          <td>Priya Sharma</td>
+          <td>priya@example.com</td>
+          <td>
+            <select class="role-dropdown">
+              <option>User</option>
+              <option>Agent</option>
+              <option selected>Admin</option>
+            </select>
+          </td>
+          <td><span class="status active">Active</span></td>
+          <td>
+            <button class="action-btn deactivate">Deactivate</button>
+            <button class="action-btn delete">Delete</button>
+          </td>
+        </tr>
+        <tr>
+          <td>Rahul Mehra</td>
+          <td>rahul@example.com</td>
+          <td>
+            <select class="role-dropdown">
+              <option selected>User</option>
+              <option>Agent</option>
+              <option>Admin</option>
+            </select>
+          </td>
+          <td><span class="status inactive">Inactive</span></td>
+          <td>
+            <button class="action-btn activate">Activate</button>
+            <button class="action-btn delete">Delete</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="container">
+    <h2>Manage Ticket Categories</h2>
+    <input type="text" placeholder="Enter new category">
+    <button class="btn">Add Category</button>
+
+    <ul>
+      <li>Login Issues <button class="btn">Delete</button></li>
+      <li>Technical Support <button class="btn">Delete</button></li>
+      <li>Billing <button class="btn">Delete</button></li>
+    </ul>
+
+    <div class="button-container">
+      <a href="index.html"><button class="back-btn">⬅ Back to Main Menu</button></a>
+      <a href="exit.html"><button class="exit-btn">⛔ Exit</button></a>
+    </div>
+  </div>
+</body>
+</html>
